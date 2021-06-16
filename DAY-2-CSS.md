@@ -1,0 +1,2 @@
+CSS is introduced.
+![](https://www.google.ca/url?sa=i&url=https%3A%2F%2Fwww.vhv.rs%2Fviewpic%2FTihhbxo_pokemon-pikachu-png-clipart-pikachu-png-transparent-png%2F&psig=AOvVaw2gCZSZZff8BtewRFGuXlxM&ust=1623971886662000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDn_O6knfECFQAAAAAdAAAAABAU)
