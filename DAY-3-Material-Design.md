@@ -1,0 +1,1 @@
+Added Material Design to the home page.
